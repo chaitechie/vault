@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vault Cryptography Notes</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f5f7fa;
+      --surface: #ffffff;
+      --text: #1f2933;
+      --muted: #68737d;
+      --border: #dce3ea;
+      --accent: #5b21b6;
+      --accent-soft: #ede9fe;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #111827;
+        --surface: #1f2937;
+        --text: #f3f4f6;
+        --muted: #b8c0ca;
+        --border: #374151;
+        --accent: #c4b5fd;
+        --accent-soft: #312e81;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 48px auto;
+    }
+
+    header {
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2rem, 6vw, 3.25rem);
+      line-height: 1.1;
+    }
+
+    header p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .chapter {
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+      box-shadow: 0 12px 30px rgb(15 23 42 / 8%);
+    }
+
+    .chapter-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .chapter-header h2 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+
+    .chapter-header a {
+      flex: none;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--background);
+      padding: 8px 13px;
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    nav {
+      padding: 8px 24px 16px;
+    }
+
+    nav ol {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: lessons;
+    }
+
+    nav li {
+      counter-increment: lessons;
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav li:last-child {
+      border-bottom: 0;
+    }
+
+    nav a {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      padding: 13px 0;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    nav a::before {
+      content: counter(lessons, decimal-leading-zero);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: var(--accent);
+    }
+
+    nav a:focus-visible,
+    .chapter-header a:focus-visible {
+      outline: 3px solid var(--accent-soft);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Vault Cryptography Notes</h1>
+      <p>Study notes and practical reference material.</p>
+    </header>
+
+    <section class="chapter" aria-labelledby="chapter-1">
+      <div class="chapter-header">
+        <h2 id="chapter-1">Chapter 1 — Introduction to Cryptography</h2>
+        <a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md">Open chapter</a>
+      </div>
+
+      <nav aria-label="Chapter 1 table of contents">
+        <ol>
+          <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#lesson-110--public-key-infrastructure-pki-fundamentals">Lesson 1.10 — Public Key Infrastructure (PKI) Fundamentals</a></li>
+          <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#lesson-111--digital-certificates-anatomy-and-components">Lesson 1.11 — Digital Certificates: Anatomy and Components</a></li>
+          <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#lesson-112--cryptographic-algorithms-and-key-sizes">Lesson 1.12 — Cryptographic Algorithms and Key Sizes</a></li>
+        </ol>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
