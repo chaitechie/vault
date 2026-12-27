@@ -82,6 +82,42 @@
       font-size: 1.25rem;
     }
 
+    details {
+      border-bottom: 1px solid var(--border);
+    }
+
+    details:last-child {
+      border-bottom: 0;
+    }
+
+    summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 14px 24px;
+      font-weight: 700;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::before {
+      content: "▸";
+      display: inline-block;
+      width: 18px;
+      color: var(--accent);
+      transition: transform 120ms ease;
+    }
+
+    details[open] summary::before {
+      transform: rotate(90deg);
+    }
+
+    summary:focus-visible {
+      outline: 3px solid var(--accent-soft);
+      outline-offset: -3px;
+    }
+
     .chapter-header a {
       flex: none;
       border-radius: 999px;
@@ -155,13 +191,25 @@
         <a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md">Open chapter</a>
       </div>
 
-      <nav aria-label="Chapter 1 table of contents">
-        <ol>
-          <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#lesson-110--public-key-infrastructure-pki-fundamentals">Lesson 1.10 — Public Key Infrastructure (PKI) Fundamentals</a></li>
-          <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#lesson-111--digital-certificates-anatomy-and-components">Lesson 1.11 — Digital Certificates: Anatomy and Components</a></li>
-          <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#lesson-112--cryptographic-algorithms-and-key-sizes">Lesson 1.12 — Cryptographic Algorithms and Key Sizes</a></li>
-        </ol>
-      </nav>
+      <details open>
+        <summary>Table of contents</summary>
+        <nav aria-label="Chapter 1 table of contents">
+          <ol>
+            <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#11-what-exactly-is-cryptography">1.1 — What exactly is cryptography?</a></li>
+            <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#12-what-problems-does-cryptography-solve">1.2 — What problems does cryptography solve?</a></li>
+            <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#13-where-do-we-use-cryptography-in-it-infrastructure">1.3 — Where do we use cryptography in IT infrastructure?</a></li>
+            <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#14-understanding-the-basic-cryptographic-terminology">1.4 — Understanding the basic cryptographic terminology</a></li>
+            <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#15-introduction-to-openssl">1.5 — Introduction to OpenSSL</a></li>
+            <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#16-checkpoint--test-your-understanding">1.6 — Checkpoint: Test your understanding</a></li>
+            <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#lesson-17--symmetric-vs-asymmetric-cryptography">1.7 — Symmetric vs Asymmetric Cryptography</a></li>
+            <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#lesson-18--hashing-vs-encryption-vs-encoding">1.8 — Hashing vs Encryption vs Encoding</a></li>
+            <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#lesson-19--digital-signatures">1.9 — Digital Signatures</a></li>
+            <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#lesson-110--public-key-infrastructure-pki-fundamentals">1.10 — Public Key Infrastructure (PKI) Fundamentals</a></li>
+            <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#lesson-111--digital-certificates-anatomy-and-components">1.11 — Digital Certificates: Anatomy and Components</a></li>
+            <li><a href="Chapter%201%3A%20Introduction%20to%20Cryptography.md#lesson-112--cryptographic-algorithms-and-key-sizes">1.12 — Cryptographic Algorithms and Key Sizes</a></li>
+          </ol>
+        </nav>
+      </details>
     </section>
   </main>
 </body>
